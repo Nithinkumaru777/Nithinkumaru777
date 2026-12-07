@@ -5,7 +5,7 @@
   "hunger": 100,
   "xp": 39,
   "level": 2,
-  "mood": "coding",
+  "mood": "sleeping",
   "moodUntil": "2026-11-14T18:56:12.506Z",
   "pets": {
     "today": 1,
@@ -18,8 +18,8 @@
     ],
     "wearing": "hat"
   },
-  "lastDecay": "2026-12-07T07:58:18.223Z",
-  "lastPush": "2026-12-07T05:12:27Z",
+  "lastDecay": "2026-12-07T22:48:12.055Z",
+  "lastPush": "2026-12-07T14:18:10Z",
   "milestone": 1,
   "users": {
     "Nithinkumaru777": {
