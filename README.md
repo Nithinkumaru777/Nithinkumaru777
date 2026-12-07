@@ -1,7 +1,7 @@
 <!-- This file is generated. Edit templates/README.tpl.md and scripts/config.ts, then run `npm run generate`. -->
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=1b4aad5f"><img src="assets/hero-light.svg?v=aeba0194" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=785c806b"><img src="assets/hero-light.svg?v=a9ebe1ef" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
 
 </div>
 
@@ -11,7 +11,7 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=e61061fd"><img src="assets/byte-light.svg?v=bd20dbc1" width="600" alt="Byte is fast asleep until 7 am. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=bf2c4bb5"><img src="assets/byte-light.svg?v=666bc2ad" width="600" alt="Byte is fast asleep until 7 am. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
 
 <sub>GitHub pages can't run code, so these buttons work through issues: press one, then press <b>Create</b>. To drag, pet and feed Byte right now, <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><b>play with him live</b></a>.</sub>
 
@@ -28,7 +28,7 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 ## About me
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=bbec0e32"><img src="assets/about-light.svg?v=194cfb26" width="100%" alt="About Nithin Kumar U: based in Bengaluru, India. Building websites, dashboards, apps and AI tools for clients. Learning motion design and desktop engineering. Ask me about shipping a client project end to end."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=0e828188"><img src="assets/about-light.svg?v=64f9652e" width="100%" alt="About Nithin Kumar U: based in Bengaluru, India. Building websites, dashboards, apps and AI tools for clients. Learning motion design and desktop engineering. Ask me about shipping a client project end to end."></picture></a>
 
 ## What I work with
 
@@ -37,7 +37,7 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 ## Featured projects
 
 <a href="https://github.com/Nithinkumaru777/saakh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-saakh-dark.svg?v=3ca1ce4c"><img src="assets/project-saakh-light.svg?v=dfeab904" width="49%" alt="Saakh: AI loan eligibility and risk assessment. 0 stars."></picture></a>
-<a href="https://github.com/Nithinkumaru777/meeting-action-log"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-meeting-action-log-dark.svg?v=9d89e346"><img src="assets/project-meeting-action-log-light.svg?v=d8e869f4" width="49%" alt="Meeting Action Log: Decisions and action items from every meeting. 0 stars."></picture></a>
+<a href="https://github.com/Nithinkumaru777/meeting-action-log"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-meeting-action-log-dark.svg?v=6ad8581e"><img src="assets/project-meeting-action-log-light.svg?v=be98fdfc" width="49%" alt="Meeting Action Log: Decisions and action items from every meeting. 0 stars."></picture></a>
 
 <a href="https://github.com/Nithinkumaru777/NexusOptimize"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexusoptimize-dark.svg?v=fe27d59a"><img src="assets/project-nexusoptimize-light.svg?v=702b9666" width="49%" alt="Nexus Optimize &amp; Mod: Game optimiser and mod manager for Windows. 0 stars."></picture></a>
 <a href="https://github.com/Nithinkumaru777/gitpulse-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gitpulse-desktop-dark.svg?v=37947ef9"><img src="assets/project-gitpulse-desktop-light.svg?v=e90c13e0" width="49%" alt="GitPulse Desktop: GitHub activity at a glance, on the desktop. 1 stars."></picture></a>
@@ -52,7 +52,7 @@ Drawn by this repo's own workflow from the GitHub API. No third-party stat servi
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=d2f1b884"><img src="assets/streak-light.svg?v=cd168ee6" width="49%" alt="Contribution streak: 0 days. Longest: 36 days."></picture></a>
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=9990b94b"><img src="assets/week-light.svg?v=5d51fe74" width="49%" alt="Contributions in the last seven days: 43, 36, 0, 0, 0, 0, 0."></picture></a>
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=3a92b6a8"><img src="assets/snake-light.svg?v=237a640a" width="100%" alt="Contribution snake, with Byte chasing it."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=4c8c0616"><img src="assets/snake-light.svg?v=d625eae7" width="100%" alt="Contribution snake, with Byte chasing it."></picture></a>
 
 ## Byte's friends
 
@@ -64,7 +64,7 @@ You are X. Press an empty square, then press **Create**. Byte plays O and replie
 
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ttt-status-dark.svg?v=b6e42c94"><img src="assets/ttt-status-light.svg?v=10ff3857" width="420" alt="Tic-tac-toe with Byte. Your move. You are X. Score: friends 0, Byte 0, draws 0."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ttt-status-dark.svg?v=aa352a9e"><img src="assets/ttt-status-light.svg?v=30fc1579" width="420" alt="Tic-tac-toe with Byte. Your move. You are X. Score: friends 0, Byte 0, draws 0."></picture></a>
 <br>
 <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Cttt%7C0&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ttt-0-dark.svg?v=a162b0de"><img src="assets/ttt-0-light.svg?v=33487362" width="104" alt="Square 1: empty. Open an issue to play X here."></picture></a>
 <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Cttt%7C1&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ttt-1-dark.svg?v=caed526e"><img src="assets/ttt-1-light.svg?v=f8a39a2c" width="104" alt="Square 2: empty. Open an issue to play X here."></picture></a>
@@ -86,7 +86,7 @@ You are X. Press an empty square, then press **Create**. Byte plays O and replie
 
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=82fcc4ed"><img src="assets/footer-light.svg?v=633c3b77" width="100%" alt="Byte waves goodbye. Nithin Kumar U is open to freelance work."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=f539ce27"><img src="assets/footer-light.svg?v=341a294e" width="100%" alt="Byte waves goodbye. Nithin Kumar U is open to freelance work."></picture></a>
 
 <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><b>Play with Byte on the full site</b></a> &nbsp;·&nbsp; <a href="https://github.com/Nithinkumaru777?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/blob/main/README_SETUP.md">How this profile works</a>
 

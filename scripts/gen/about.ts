@@ -27,6 +27,6 @@ export function about(t: Theme) {
   css += `.end{opacity:0;animation:end ${cycle}s steps(1) infinite}@keyframes end{0%,${typeShare}%{opacity:0}${typeShare + 0.1}%,68%,74%,80%,86%,92%{opacity:1}65%,71%,77%,83%,89%,96%,100%{opacity:0}}`;
   const frame = `<rect x="40" y="34" width="${W - 80}" height="${H - 68}" rx="18" fill="${term.bg}" stroke="${t.ink}" stroke-width="3"/><path d="M40,82 v-30 a18,18 0 0 1 18,-18 h${W - 116} a18,18 0 0 1 18,18 v30Z" fill="${term.bar}"/>
 <circle cx="72" cy="58" r="7" fill="${t.accent}"/><circle cx="96" cy="58" r="7" fill="${t.shade}"/><circle cx="120" cy="58" r="7" fill="${term.dim}"/><text x="${W / 2}" y="64" text-anchor="middle" font-size="16" class="m" style="fill:${term.dim}">nithin@bengaluru: ~/about</text>`;
-  return doc({ w: W, h: H, t, title: `About ${config.name}: based in ${config.location}. Building ${config.about.building}. Learning ${config.about.learning}. Ask me about ${config.about.askMeAbout}.`, css, fonts: ['m'],
+  return doc({ w: W, h: H, t, title: `About ${config.name}: based in ${config.location}. Building ${config.about.building}. Learning ${config.about.learning}. Ask me about ${config.about.askMeAbout}.`, css, still: '.cv{transform:scaleX(0)}', fonts: ['m'],
     body: `${frame}${body}<rect class="end" x="${endX}" y="${endY - 20}" width="11" height="25" rx="2" fill="${t.accent}"/>` });
 }

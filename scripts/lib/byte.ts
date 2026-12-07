@@ -119,7 +119,8 @@ ${loop[mood] ?? loop.idle}
 @keyframes ${p}-ball{0%,100%{transform:translateY(0)}50%{transform:translateY(-54px)}}`;
   // Left arm cheer needs the mirrored angle.
   const cssFixed = css.replace(`.${p}-armL,.${p}-armR{animation:${p}-cheer`, `.${p}-armL{animation:${p}-cheerL .7s ${EASE.io} infinite alternate}.${p}-armR{animation:${p}-cheer`)
-    + `@keyframes ${p}-cheerL{from{transform:rotate(-150deg)}to{transform:rotate(-168deg)}}`;
+    + `@keyframes ${p}-cheerL{from{transform:rotate(-150deg)}to{transform:rotate(-168deg)}}`
+    + `@media (prefers-reduced-motion: reduce){.${p}-fx{opacity:1}}`;
 
   const svg = `<g transform="translate(${x},${y}) scale(${scale})"><ellipse cx="0" cy="3" rx="46" ry="7" fill="${ink}" opacity=".13"/><g>${bits}</g>
 <g class="${p}-root">${cape}${feet}${arm('L')}${arm('R')}${antenna}${body}${topHat}${partyHat}${screen}<g class="${p}-eyes">${eye(-17, 0)}${eye(17, 1)}</g>${shades}${mouth}${blush}${bow}${laptop}${zz}${sparkles}${rumble}</g>${fxSvg}</g>`;

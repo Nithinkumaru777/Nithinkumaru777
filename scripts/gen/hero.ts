@@ -36,7 +36,9 @@ ${roles}
 <text x="${x0}" y="262" font-size="18" class="s">${esc(config.location)}</text>
 <text x="${x0}" y="334" font-size="15" class="m s">Last updated ${clock} IST</text>
 ${b.svg}`;
-  return doc({ w: W, h: H, t, title: `${name}. ${config.roles[0]}, dashboards, AI tools and apps for real businesses. ${config.buddy} the robot waves hello.`, body, css, fonts: ['r', 'b', 'm'] });
+  // Without animation (reduced motion, or a viewer that freezes at frame 0) show the full name and the first role.
+  const still = `.cover,.caret{transform:translateX(${total.toFixed(1)}px)}.role0{opacity:1;transform:none}`;
+  return doc({ w: W, h: H, t, still, title: `${name}. ${config.roles[0]}, dashboards, AI tools and apps for real businesses. ${config.buddy} the robot waves hello.`, body, css, fonts: ['r', 'b', 'm'] });
 }
 
 export function footer(t: Theme, w: World) {
