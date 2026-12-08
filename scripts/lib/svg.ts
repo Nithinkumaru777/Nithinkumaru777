@@ -15,12 +15,12 @@ export const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 export { EASE } from './ease.ts';
 
 export interface DocOpts { w: number; h: number; t: Theme; title: string; body: string; css?: string; /** Rules for the reduced-motion (no animation) picture, so it still shows the finished state. */ still?: string; fonts?: (keyof typeof FACES)[]; frame?: boolean }
-/** Wrap a section in a self-contained SVG: embedded fonts, shared text styles and a reduced-motion switch. */
+/** Wrap a section in a self-contained SVG: embedded fonts, shared text styles. Animations always play, even when the OS asks for reduced motion (owner's choice). */
 export function doc({ w, h, t, title, body, css = '', still = '', fonts = ['r', 'b'], frame = true }: DocOpts) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(title)}"><title>${esc(title)}</title><style>${fonts.map((f) => FACES[f]).join('')}
 text{font-family:'Fredoka','Trebuchet MS',sans-serif;fill:${t.ink}}.b{font-weight:600}.s{fill:${t.sub}}.m{font-family:'JBMono',ui-monospace,monospace;font-weight:500}.a{fill:${t.accentText}}
 ${css}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}${still}}</style>${frame ? `<rect x="1.5" y="1.5" width="${w - 3}" height="${h - 3}" rx="22" fill="${t.card}" stroke="${t.line}" stroke-width="3"/>` : ''}${body}</svg>`;
+@media (prefers-reduced-motion: reduce){${still}}</style>${frame ? `<rect x="1.5" y="1.5" width="${w - 3}" height="${h - 3}" rx="22" fill="${t.card}" stroke="${t.line}" stroke-width="3"/>` : ''}${body}</svg>`;
 }
 /** Section heading used at the top-left of most cards. */
 export const heading = (t: Theme, text: string, x = 28, y = 40) => `<text x="${x}" y="${y}" class="b" font-size="20">${esc(text)}</text><rect x="${x}" y="${y + 9}" width="34" height="4" rx="2" fill="${t.accent}"/>`;

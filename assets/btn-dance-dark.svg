@@ -2,7 +2,7 @@
 text{font-family:'Fredoka','Trebuchet MS',sans-serif;fill:#F8EDDD}.b{font-weight:600}.s{fill:#B9A894}.m{font-family:'JBMono',ui-monospace,monospace;font-weight:500}.a{fill:#FF8A55}
 .ic{transform-box:fill-box;transform-origin:center;animation:wig 2.6s cubic-bezier(.3,1.4,.5,1) 1.4s infinite}@keyframes wig{0%,70%,100%{transform:none}78%{transform:rotate(-14deg) scale(1.15)}86%{transform:rotate(10deg) scale(1.15)}94%{transform:rotate(-4deg)}}
 .sh{animation:sh 5s cubic-bezier(.65,0,.35,1) 2s infinite}@keyframes sh{0%,60%{transform:translateX(-80px)}90%,100%{transform:translateX(260px)}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><clipPath id="c"><rect x="2" y="2" width="186" height="54" rx="27"/></clipPath><rect x="2" y="2" width="186" height="54" rx="27" fill="#27201A" stroke="#F8EDDD" stroke-width="3"/>
+@media (prefers-reduced-motion: reduce){}</style><clipPath id="c"><rect x="2" y="2" width="186" height="54" rx="27"/></clipPath><rect x="2" y="2" width="186" height="54" rx="27" fill="#27201A" stroke="#F8EDDD" stroke-width="3"/>
 <g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="34" height="58" fill="#FF7A3D" opacity=".16" transform="skewX(-20)"/></g>
 <circle cx="31" cy="29" r="19" fill="#FF7A3D"/><g transform="translate(31,29)"><path class="ic" d="M-6,10 a4,4 0 1 0 0.1,0 M6,6 a4,4 0 1 0 0.1,0 M-2,10 v-18 l12,-4 v18" fill="none" stroke="#1C1713" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="118" y="35.500" text-anchor="middle" font-size="18" class="b">Dance</text></svg>
