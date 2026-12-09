@@ -5,9 +5,16 @@
 
 </div>
 
+<div align="center">
+
+<h3><a href="https://nithinkumaru777.github.io/PORTFOLIO/">Visit my portfolio →</a></h3>
+<sub>Real client work, a 3D view where every project is a planet, and Byte waiting to answer questions about me.</sub>
+
+</div>
+
 ## Meet Byte
 
-Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11 pm in Bengaluru and levels up when people are kind to it. Press a button, then press **Create** on the page that opens. Byte answers in about a minute.
+Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11 pm in Bengaluru and levels up when people are kind to it. Press a button, then press **Create** on the page that opens. Byte answers in about a minute. Byte also lives on <a href="https://nithinkumaru777.github.io/PORTFOLIO/">my portfolio</a>, where you can click him and ask anything about my work.
 
 <div align="center">
 
@@ -63,6 +70,6 @@ You are X. Press an empty square, then press **Create**. Byte plays O and replie
 
 {{footer}}
 
-<a href="{{site}}"><b>Play with Byte on the full site</b></a> &nbsp;·&nbsp; <a href="{{github}}?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="{{repo}}/blob/main/README_SETUP.md">How this profile works</a>
+<a href="{{site}}"><b>Play with Byte on the full site</b></a> &nbsp;·&nbsp; <a href="https://nithinkumaru777.github.io/PORTFOLIO/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="{{github}}?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="{{repo}}/blob/main/README_SETUP.md">How this profile works</a>
 
 </div>
