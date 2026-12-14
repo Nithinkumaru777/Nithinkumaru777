@@ -1,6 +1,6 @@
 {
   "live": true,
-  "fetchedAt": "2026-12-13T07:31:28.433Z",
+  "fetchedAt": "2026-12-14T00:49:25.707Z",
   "stars": 2,
   "commitsYear": 7328,
   "prs": 1523,
@@ -30,15 +30,11 @@
     }
   ],
   "streak": {
-    "current": 7,
+    "current": 0,
     "longest": 36,
-    "alive": true
+    "alive": false
   },
   "week": [
-    {
-      "day": "2026-12-07",
-      "count": 22
-    },
     {
       "day": "2026-12-08",
       "count": 9
@@ -61,6 +57,10 @@
     },
     {
       "day": "2026-12-13",
+      "count": 0
+    },
+    {
+      "day": "2026-12-14",
       "count": 0
     }
   ],
@@ -431,6 +431,7 @@
     5,
     18,
     9,
+    0,
     0
   ],
   "projects": {
