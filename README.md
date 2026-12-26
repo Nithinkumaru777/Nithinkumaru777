@@ -1,7 +1,7 @@
 <!-- This file is generated. Edit templates/README.tpl.md and scripts/config.ts, then run `npm run generate`. -->
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=bd4d962e"><img src="assets/hero-light.svg?v=7d90a15d" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=f8c6b755"><img src="assets/hero-light.svg?v=3ee418cb" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
 
 </div>
 
@@ -56,8 +56,8 @@ Drawn by this repo's own workflow from the GitHub API. No third-party stat servi
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=1fd5f053"><img src="assets/stats-light.svg?v=3733017f" width="49%" alt="GitHub stats for Nithin Kumar U: 2 stars, 7385 commits this year, 1523 pull requests, 1613 issues, 16 repos, 3 followers."></picture></a>
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=f2a89895"><img src="assets/languages-light.svg?v=af04a349" width="49%" alt="Most used languages: Python 32%, TypeScript 27%, Java 24%, JavaScript 9%, HTML 8%."></picture></a>
 
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=35d6bc54"><img src="assets/streak-light.svg?v=92a9899b" width="49%" alt="Contribution streak: 1 days. Longest: 36 days."></picture></a>
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=4273fbee"><img src="assets/week-light.svg?v=bbac3a1b" width="49%" alt="Contributions in the last seven days: 0, 0, 0, 11, 0, 22, 0."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=ab8cab72"><img src="assets/streak-light.svg?v=2e9851db" width="49%" alt="Contribution streak: 0 days. Longest: 36 days."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=d0b5b136"><img src="assets/week-light.svg?v=f8b92c70" width="49%" alt="Contributions in the last seven days: 0, 0, 11, 0, 22, 0, 0."></picture></a>
 
 <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=ffb7ae4f"><img src="assets/snake-light.svg?v=77dd79cc" width="100%" alt="Contribution snake, with Byte chasing it."></picture></a>
 
