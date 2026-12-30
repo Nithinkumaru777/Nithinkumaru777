@@ -1,7 +1,7 @@
 <!-- This file is generated. Edit templates/README.tpl.md and scripts/config.ts, then run `npm run generate`. -->
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=34d5f014"><img src="assets/hero-light.svg?v=f364a20b" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=a9fab918"><img src="assets/hero-light.svg?v=c07d5849" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
 
 </div>
 
@@ -18,7 +18,7 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=70e98dc2"><img src="assets/byte-light.svg?v=656edd60" width="600" alt="Byte is fast asleep until 7 am. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=f5bf25e4"><img src="assets/byte-light.svg?v=0c730a88" width="600" alt="Byte is tummy is rumbling. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
 
 <sub>GitHub pages can't run code, so these buttons work through issues: press one, then press <b>Create</b>. To drag, pet and feed Byte right now, <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><b>play with him live</b></a>.</sub>
 
@@ -30,6 +30,8 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Caccessory%7Chat&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-hat-dark.svg?v=4d8d0f6e"><img src="assets/btn-hat-light.svg?v=80137697" width="150" alt="Give a hat"></picture></a>
 
 <sub>More: <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Cfeed%7Cdosa&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds.">feed a dosa</a>, <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Cfeed%7Cchai&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds.">pour some chai</a>, <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Caccessory%7Cshades&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds.">shades</a>, <a href="https://github.com/Nithinkumaru777/Nithinkumaru777/issues/new?title=byte%7Caccessory%7Cbow&body=Just%20press%20%22Create%22%20(or%20%22Submit%20new%20issue%22).%20Byte%20replies%20in%20a%20few%20seconds.">bow tie</a>. To leave your own note, press <b>Say hi</b> and change the words after <code>byte|say|</code> (80 characters at most).</sub>
+
+<sub>Did Byte make you smile? <a href="https://github.com/Nithinkumaru777/Nithinkumaru777"><b>Star his repo</b></a>. He throws a party when the stars hit 5, 10 and 25.</sub>
 
 </div>
 
@@ -53,11 +55,11 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 Drawn by this repo's own workflow from the GitHub API. No third-party stat services.
 
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=e4c3a5f4"><img src="assets/stats-light.svg?v=e5c3b6d2" width="49%" alt="GitHub stats for Nithin Kumar U: 2 stars, 7429 commits this year, 1523 pull requests, 1613 issues, 16 repos, 3 followers."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=43183b2e"><img src="assets/stats-light.svg?v=fbac0efc" width="49%" alt="GitHub stats for Nithin Kumar U: 2 stars, 7431 commits this year, 1524 pull requests, 1613 issues, 16 repos, 3 followers."></picture></a>
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=f2a89895"><img src="assets/languages-light.svg?v=af04a349" width="49%" alt="Most used languages: Python 32%, TypeScript 27%, Java 24%, JavaScript 9%, HTML 8%."></picture></a>
 
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=34638071"><img src="assets/streak-light.svg?v=05cebf8f" width="49%" alt="Contribution streak: 2 days. Longest: 36 days."></picture></a>
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=12c621e5"><img src="assets/week-light.svg?v=2a0acedd" width="49%" alt="Contributions in the last seven days: 0, 22, 0, 0, 0, 28, 16."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=f8387544"><img src="assets/streak-light.svg?v=2dac525c" width="49%" alt="Contribution streak: 3 days. Longest: 36 days."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=52913aaf"><img src="assets/week-light.svg?v=ea039827" width="49%" alt="Contributions in the last seven days: 22, 0, 0, 0, 28, 16, 3."></picture></a>
 
 <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=12209d7f"><img src="assets/snake-light.svg?v=f323c6b7" width="100%" alt="Contribution snake, with Byte chasing it."></picture></a>
 
