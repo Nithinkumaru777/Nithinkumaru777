@@ -1,7 +1,7 @@
 <!-- This file is generated. Edit templates/README.tpl.md and scripts/config.ts, then run `npm run generate`. -->
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=1e5ca2ed"><img src="assets/hero-light.svg?v=1f4fcd7c" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=5cc463ed"><img src="assets/hero-light.svg?v=aa28e793" width="100%" alt="Nithin Kumar U. I build websites, dashboards, AI tools and apps for real businesses. Byte the robot waves hello."></picture></a>
 
 </div>
 
@@ -18,7 +18,7 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 <div align="center">
 
-<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=f5bf25e4"><img src="assets/byte-light.svg?v=0c730a88" width="600" alt="Byte is tummy is rumbling. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
+<a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/byte-dark.svg?v=70e98dc2"><img src="assets/byte-light.svg?v=656edd60" width="600" alt="Byte is fast asleep until 7 am. Level 2. Happiness 50, energy 100, hunger 100. 1 pets all-time."></picture></a>
 
 <sub>GitHub pages can't run code, so these buttons work through issues: press one, then press <b>Create</b>. To drag, pet and feed Byte right now, <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><b>play with him live</b></a>.</sub>
 
@@ -55,11 +55,11 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 Drawn by this repo's own workflow from the GitHub API. No third-party stat services.
 
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=43183b2e"><img src="assets/stats-light.svg?v=fbac0efc" width="49%" alt="GitHub stats for Nithin Kumar U: 2 stars, 7431 commits this year, 1524 pull requests, 1613 issues, 16 repos, 3 followers."></picture></a>
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=f2a89895"><img src="assets/languages-light.svg?v=af04a349" width="49%" alt="Most used languages: Python 32%, TypeScript 27%, Java 24%, JavaScript 9%, HTML 8%."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=c841626d"><img src="assets/stats-light.svg?v=b52de62a" width="49%" alt="GitHub stats for Nithin Kumar U: 2 stars, 7433 commits this year, 1525 pull requests, 1613 issues, 16 repos, 3 followers."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=fb8f6f11"><img src="assets/languages-light.svg?v=8e407616" width="49%" alt="Most used languages: Python 32%, TypeScript 27%, Java 24%, JavaScript 9%, HTML 8%."></picture></a>
 
 <a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=f8387544"><img src="assets/streak-light.svg?v=2dac525c" width="49%" alt="Contribution streak: 3 days. Longest: 36 days."></picture></a>
-<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=52913aaf"><img src="assets/week-light.svg?v=ea039827" width="49%" alt="Contributions in the last seven days: 22, 0, 0, 0, 28, 16, 3."></picture></a>
+<a href="https://github.com/Nithinkumaru777?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg?v=e1d64695"><img src="assets/week-light.svg?v=144f5d85" width="49%" alt="Contributions in the last seven days: 22, 0, 0, 0, 28, 16, 6."></picture></a>
 
 <a href="https://nithinkumaru777.github.io/Nithinkumaru777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=5fe0b04d"><img src="assets/snake-light.svg?v=e52e9987" width="100%" alt="Contribution snake, with Byte chasing it."></picture></a>
 
