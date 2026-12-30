@@ -41,7 +41,7 @@ The job updates `state/`, redraws the pictures, commits `Byte: <action> by @<use
 
 Issues whose title does not start with `byte|` are left alone, so the "Write to me on GitHub" button on the site stays a normal issue for you to read.
 
-Every 3 hours `update.yml` lets time pass (hunger rises, energy recovers, faster at night), picks the mood from the clock in IST and from your activity (asleep 23:00–07:00, coding if you pushed to another repo in the last 3 hours, excited after a big day, celebrating when your stars pass 1, 5, 10, 25, 50, 100, ...), refreshes the stats, and commits only if a picture actually changed.
+Every hour, or as often as GitHub lets a schedule run, `update.yml` lets time pass (hunger rises, energy recovers, faster at night), picks the mood from the clock in IST and from your activity (asleep 23:00–07:00, coding if you pushed to another repo in the last 3 hours, excited after a big day, celebrating when your stars pass 1, 5, 10, 25, 50, 100, ...), refreshes the stats, and commits only if a picture actually changed.
 
 ## Common changes
 

@@ -26,6 +26,8 @@ Byte is my robot buddy. It lives in this README, gets hungry, falls asleep at 11
 
 <sub>More: {{extras}}. To leave your own note, press <b>Say hi</b> and change the words after <code>byte|say|</code> (80 characters at most).</sub>
 
+<sub>Did Byte make you smile? <a href="{{repo}}"><b>Star his repo</b></a>. He throws a party when the stars hit 5, 10 and 25.</sub>
+
 </div>
 
 ## About me
