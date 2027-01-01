@@ -5,7 +5,7 @@
   "hunger": 100,
   "xp": 39,
   "level": 2,
-  "mood": "hungry",
+  "mood": "sleeping",
   "moodUntil": "2026-11-14T18:56:12.506Z",
   "pets": {
     "today": 1,
@@ -18,7 +18,7 @@
     ],
     "wearing": "hat"
   },
-  "lastDecay": "2027-01-01T03:48:27.165Z",
+  "lastDecay": "2027-01-01T20:52:21.723Z",
   "lastPush": "2026-12-30T16:05:49Z",
   "milestone": 1,
   "users": {
